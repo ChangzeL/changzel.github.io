@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changze Li</title>
+<meta name="description" content="Changze Li is a Computer Science undergraduate at Virginia Tech working on data representation and reasoning pipelines for large language models, and on provable security for autonomous agents.">
+<link rel="canonical" href="https://changzel.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='%23fff'%3ECL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--ink:#f2f2f2;--soft:#a6a6a6;--line:#2b2b2b;--link:#e6cda3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.wrap{max-width:1040px;margin-inline:auto;padding-inline:24px}
+a{color:var(--link);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:3px}
+h1,h2,h3,p,ul{margin:0}
+h2{font-size:26px;line-height:1.15;letter-spacing:-.01em}
+h3{font-size:18px;line-height:1.35}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Intro */
+.hero{display:grid;grid-template-columns:240px minmax(0,1fr);gap:52px;align-items:start;padding-block:72px 60px}
+.photo{display:block;width:240px;height:300px;object-fit:cover;border-radius:6px}
+.intro:only-child{grid-column:1/-1}
+h1{font-size:clamp(40px,6vw,52px);line-height:1;letter-spacing:-.02em}
+.bio{margin-top:22px}
+.bio p{max-width:42em}
+.bio p+p{margin-top:14px}
+.links{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:18px;padding:0;list-style:none;font-weight:600}
+.links a{display:inline-block;padding-block:8px}
+.mail{margin-top:4px;color:var(--soft)}
+
+/* Sections */
+section{padding-block:40px;border-top:1px solid var(--line)}
+.featured{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;margin-top:20px}
+.featured p{margin-top:10px}
+.meta{color:var(--soft);font-size:15.5px}
+.meta strong{color:var(--ink)}
+.rows{display:grid;margin-top:8px;padding:0;list-style:none}
+.rows>li{display:grid;grid-template-columns:172px minmax(0,1fr);gap:28px;padding-block:16px}
+.rows>li+li{border-top:1px solid var(--line)}
+.rows>li:last-child{padding-bottom:0}
+.key{font-weight:600;color:var(--soft);font-size:15.5px;line-height:1.55}
+.rows p{margin-top:4px}
+.featured .out,.rows .out{display:flex;flex-wrap:wrap;gap:0 18px}
+.out a{padding-block:4px}
+.note{margin-top:14px}
+.points{margin-top:8px;padding-left:1.1em;list-style:disc}
+.points li{margin-top:6px}
+.points li::marker{color:var(--soft)}
+main{padding-bottom:40px}
+
+@media(max-width:800px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:26px;padding-block:40px}
+  .photo{width:160px;height:200px}
+  .featured{grid-template-columns:minmax(0,1fr);gap:30px}
+  .rows>li{grid-template-columns:minmax(0,1fr);gap:4px}
+  section{padding-block:34px}
+}
+@media print{:root{color-scheme:light;--bg:#fff;--ink:#000;--soft:#444;--line:#ccc;--link:#000}}
+</style>
+</head>
+<body>
+
+<header class="wrap hero">
+  <img class="photo" src="photo.jpg" width="640" height="800" alt="Portrait of Changze Li" onerror="this.remove()">
+  <div class="intro">
+      <h1>Changze Li</h1>
+      <div class="bio">
+        <p>I am a senior in Computer Science at Virginia Tech, advised by Prof. Peng Gao and Prof. Wu-chun Feng.</p>
+        <p>My research focuses on data representation and reasoning pipelines for LLMs in knowledge-intensive domains such as cyber threat intelligence (CTI). My work covers cross-source knowledge graph construction, benchmarking of retrieval-augmented LLMs, and MITRE ATT&amp;CK technique extraction. I have also fine-tuned LLMs for network traffic analysis and studied state space models for low-dose CT denoising.</p>
+        <p>I am interested in training LLMs to internalize expert-designed data strategies and multi-step reasoning patterns, with less reliance on predefined pipelines. I also plan to continue my current research on provable security for autonomous agents.</p>
+      </div>
+      <ul class="links">
+        <li><a href="CV.pdf">CV</a></li>
+        <li><a href="https://scholar.google.com/citations?user=FbMq20EAAAAJ&amp;hl=en">Google Scholar</a></li>
+        <li><a href="https://github.com/ChangzeL">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/changze-li">LinkedIn</a></li>
+        <li><a href="https://orcid.org/0009-0000-5024-3009">ORCID</a></li>
+      </ul>
+      <p class="mail">changzeli9066 [at] gmail [dot] com</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="research">
+    <h2>Selected work</h2>
+    <div class="featured">
+      <article>
+        <h3>BEACON</h3>
+        <div class="meta">First author, WSDM 2027</div>
+        <p>BEACON constructs a unified knowledge graph from heterogeneous CTI sources. It anchors each report on attack behaviors mapped to MITRE ATT&amp;CK techniques, and aligns entities across sources by the overlap of their technique neighborhoods. It outperforms all baselines by at least 23 F1 points on extraction and 9 on cross-source alignment.</p>
+        <p class="out"><a href="https://arxiv.org/abs/2608.28394">Paper</a><a href="https://github.com/peng-gao-lab/beacon-cti">Code</a></p>
+      </article>
+      <article>
+        <h3>Less is More</h3>
+        <div class="meta">First author, IEEE HPEC 2026</div>
+        <p>This work integrates Mamba, a selective state space model, into a U-Net for low-dose CT denoising. Placing Mamba blocks at a few specific positions outperforms uniform integration, and reduces MSE by 38.3% over the baseline with little added memory or inference time.</p>
+        <p class="out"><a href="https://ieeexplore.ieee.org/abstract/document/11802161">Paper</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <ul class="rows">
+      <li><div class="key">WSDM 2027</div><div>
+        <h3>BEACON: Behavior-Anchored Cross-Source Knowledge Graph Construction for Cyber Threat Intelligence</h3>
+        <p class="meta"><strong>Changze Li</strong>, Yutong Cheng, Tsania Camila Finnisa, Qian Cui, Wei Ding, Peng Gao</p>
+        <p class="out"><a href="https://arxiv.org/abs/2608.28394">arXiv</a><a href="https://github.com/peng-gao-lab/beacon-cti">Code</a></p></div></li>
+      <li><div class="key">IEEE HPEC 2026</div><div>
+        <h3>Less is More: Targeted Mamba Deep Learning Integration for Low-Dose CT Denoising</h3>
+        <p class="meta"><strong>Changze Li</strong>, Junkai Zhang, Wu-chun Feng</p>
+        <p class="out"><a href="https://ieeexplore.ieee.org/abstract/document/11802161">IEEE Xplore</a></p></div></li>
+      <li><div class="key">ACM KDD 2026</div><div>
+        <h3>CTIConnect: A Benchmark for Retrieval-Augmented LLMs over Heterogeneous Cyber Threat Intelligence</h3>
+        <p class="meta">Yutong Cheng, Yang Liu, <strong>Changze Li</strong>, Dawn Song, Peng Gao</p>
+        <p class="out"><a href="https://doi.org/10.1145/3770855.3817527">ACM Digital Library</a><a href="https://arxiv.org/abs/2510.11974">arXiv</a></p></div></li>
+      <li><div class="key">Preprint, 2026</div><div>
+        <h3>CTI2TTP: Evidence-Grounded TTP Extraction from Cyber Threat Intelligence via Diverge-then-Converge Verification</h3>
+        <p class="meta">Yutong Cheng*, <strong>Changze Li</strong>*, Raihan Sultan Pasha Basuki, Qian Cui, Wei Ding, Peng Gao</p>
+        <p class="out"><a href="https://arxiv.org/abs/2605.25836">arXiv</a></p></div></li>
+      <li><div class="key">Preprint, 2026</div><div>
+        <h3>CortexCTI: From Knowledge Repositories to Agent-Native Knowledge Infrastructure for Cyber Threat Intelligence</h3>
+        <p class="meta">Yutong Cheng, Hao Fu, <strong>Changze Li</strong>, Qian Cui, Wei Ding, Lingzhi Wang, Yan Chen, Peng Gao</p>
+        <p class="out"><a href="https://arxiv.org/abs/2608.18613">arXiv</a></p></div></li>
+    </ul>
+    <p class="meta note">* Co-first authors</p>
+  </section>
+
+  <section id="experience">
+    <h2>Research experience</h2>
+    <ul class="rows">
+      <li><div class="key">Sept 2024 – present</div><div>
+        <h3>Security &amp; Intelligence Lab, Virginia Tech</h3>
+        <p class="meta">Research assistant, advised by Prof. Peng Gao</p>
+        <ul class="points">
+          <li>Designed the BEACON framework, implemented the construction and alignment pipeline, and ran all experiments.</li>
+          <li>Built the RAG evaluation harness for CTIConnect and designed the question generation process behind its 1,860 expert-verified QA pairs.</li>
+          <li>Built an open-source <a href="https://github.com/peng-gao-lab/cti-crawler">CTI crawler</a> covering 40 intelligence platforms and 26 APT report sources, adopted by three research groups.</li>
+          <li>Fine-tuned a general-purpose LLM for network traffic analysis with p-tuning v2, reaching 98% F1 on malware traffic and botnet detection.</li>
+        </ul></div></li>
+      <li><div class="key">Apr 2025 – present</div><div>
+        <h3>SyNeRGy Lab, Virginia Tech</h3>
+        <p class="meta">Research assistant, advised by Prof. Wu-chun Feng</p>
+        <ul class="points"><li>Led Less is More, from the design of the Mamba integration to the experiments and writing.</li></ul></div></li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2>Education and honors</h2>
+    <ul class="rows">
+      <li><div class="key">2023 – 2027</div><div><h3>Virginia Tech</h3><p class="meta">B.S. in Computer Science, GPA 4.0/4.0, expected May 2027</p></div></li>
+      <li><div class="key">Honors</div><div>
+        <p style="margin:0">CRA Outstanding Undergraduate Researcher Award, Honorable Mention, 2026–2027</p>
+        <p>David Heilman Research Award, 2026</p>
+        <p>VT Junior Scholars, 2026</p>
+        <p>VT Sophomore Scholars, 2025</p></div></li>
+    </ul>
+  </section>
+
+  <section id="service">
+    <h2>Professional service</h2>
+    <ul class="rows">
+      <li><div class="key">Reviewer</div><div>IEEE Transactions on Dependable and Secure Computing (TDSC), Workshop on Agents in the Wild (AIWILD)</div></li>
+      <li><div class="key">External reviewer</div><div>IEEE S&amp;P, USENIX Security, ACM CCS, NDSS, IEEE EuroS&amp;P, ACM Web Conference, ACL Rolling Review</div></li>
+    </ul>
+  </section>
+
+</main>
+</body>
+</html>
