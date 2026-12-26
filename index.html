@@ -75,7 +75,10 @@ h1{font-size:clamp(40px,6vw,52px);line-height:1;letter-spacing:-.02em}
 
 /* Sections */
 section{padding-block:40px;border-top:1px solid var(--line)}
-.featured{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;margin-top:20px}
+.featured{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:20px}
+.featured article{display:grid;grid-row:span 5;grid-template-rows:subgrid}
+.fig{display:block;margin-top:18px}
+.fig img{display:block;width:100%;height:auto;border-radius:6px}
 .featured p{margin-top:10px}
 .meta{color:var(--soft);font-size:15.5px}
 .meta strong{color:var(--ink)}
@@ -85,6 +88,7 @@ section{padding-block:40px;border-top:1px solid var(--line)}
 .rows>li:last-child{padding-bottom:0}
 .key{font-weight:600;color:var(--soft);font-size:15.5px;line-height:1.55}
 .rows p{margin-top:4px}
+.featured .out{margin-top:14px}
 .featured .out,.rows .out{display:flex;flex-wrap:wrap;gap:0 18px}
 .out a{padding-block:4px}
 .note{margin-top:14px}
@@ -96,7 +100,8 @@ main{padding-bottom:40px}
 @media(max-width:800px){
   .hero{grid-template-columns:minmax(0,1fr);gap:26px;padding-block:40px}
   .photo{width:160px;height:200px}
-  .featured{grid-template-columns:minmax(0,1fr);gap:30px}
+  .featured{grid-template-columns:minmax(0,1fr);gap:36px}
+  .featured article{display:block;grid-row:auto}
   .rows>li{grid-template-columns:minmax(0,1fr);gap:4px}
   section{padding-block:34px}
 }
@@ -134,12 +139,14 @@ main{padding-bottom:40px}
         <h3>BEACON</h3>
         <div class="meta">First author, WSDM 2027</div>
         <p>BEACON constructs a unified knowledge graph from heterogeneous CTI sources. It anchors each report on attack behaviors mapped to MITRE ATT&amp;CK techniques, and aligns entities across sources by the overlap of their technique neighborhoods. It outperforms all baselines by at least 23 F1 points on extraction and 9 on cross-source alignment.</p>
+        <a class="fig" href="beacon.pdf"><img src="beacon.jpg" width="1248" height="702" alt="BEACON overview: three CTI reports on the same campaign become report-level graphs anchored on ATT&amp;CK techniques, then merge into one consolidated graph"></a>
         <p class="out"><a href="https://arxiv.org/abs/2608.28394">Paper</a><a href="https://github.com/peng-gao-lab/beacon-cti">Code</a></p>
       </article>
       <article>
         <h3>Less is More</h3>
         <div class="meta">First author, IEEE HPEC 2026</div>
         <p>This work integrates Mamba, a selective state space model, into a U-Net for low-dose CT denoising. Placing Mamba blocks at a few specific positions outperforms uniform integration, and reduces MSE by 38.3% over the baseline with little added memory or inference time.</p>
+        <a class="fig" href="mamba.jpg"><img src="mamba.jpg" width="1248" height="702" alt="Candidate positions for the Mamba block in the encoder-decoder network: high, mid and low resolution encoder stages, and the bottleneck"></a>
         <p class="out"><a href="https://ieeexplore.ieee.org/abstract/document/11802161">Paper</a></p>
       </article>
     </div>
